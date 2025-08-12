@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pizzaria Bella Massa - Peça Online</title>
+  <meta name="description" content="Pizzaria Bella Massa - Pizzas artesanais, massas frescas e entrega rápida na sua região. Peça online ou faça sua reserva.">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #fff8f0;
+      color: #333;
+      line-height: 1.5;
+    }
+    header {
+      background: #c0392b;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.8rem;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    .hero {
+      background: url('pizza-banner.jpg') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .hero h2 {
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+    }
+    .cta-btn {
+      background: #27ae60;
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      font-size: 1rem;
+      cursor: pointer;
+      border-radius: 5px;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .section {
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .section h2 {
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .menu-item {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      padding: 15px;
+      text-align: center;
+    }
+    .menu-item img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+    }
+    /* Responsividade extra para telas pequenas */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.4rem;
+      }
+      nav a {
+        display: block;
+        margin: 5px 0;
+      }
+      .hero {
+        padding: 40px 10px;
+      }
+      .hero h2 {
+        font-size: 1.4rem;
+      }
+      .cta-btn {
+        padding: 10px 15px;
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Pizzaria Bella Massa</h1>
+    <nav>
+      <a href="#menu">Cardápio</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Pizzas Artesanais, Sabor Incomparável!</h2>
+    <a class="cta-btn" href="https://wa.me/seunumerowhatsapp" target="_blank">Peça Agora no WhatsApp</a>
+  </section>
+
+  <section id="menu" class="section">
+    <h2>Nosso Cardápio</h2>
+    <div class="menu">
+      <div class="menu-item">
+        <img src="pizza-marguerita.jpg" alt="Pizza Marguerita">
+        <h3>Pizza Marguerita</h3>
+        <p>Molho de tomate fresco, mussarela, tomate e manjericão.</p>
+        <p><strong>R$ 45,00</strong></p>
+      </div>
+      <div class="menu-item">
+        <img src="pizza-calabresa.jpg" alt="Pizza Calabresa">
+        <h3>Pizza Calabresa</h3>
+        <p>Calabresa, cebola, mussarela e orégano.</p>
+        <p><strong>R$ 47,00</strong></p>
+      </div>
+      <div class="menu-item">
+        <img src="pizza-frango.jpg" alt="Pizza Frango com Catupiry">
+        <h3>Frango com Catupiry</h3>
+        <p>Frango desfiado temperado, catupiry e mussarela.</p>
+        <p><strong>R$ 49,00</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre" class="section">
+    <h2>Sobre Nós</h2>
+    <p>Na Pizzaria Bella Massa, produzimos pizzas artesanais com ingredientes frescos e selecionados. Nosso forno a lenha garante um sabor único e irresistível. Atendemos toda a região com entrega rápida e segura.</p>
+  </section>
+
+  <section id="contato" class="section">
+    <h2>Contato</h2>
+    <p>📍 Endereço: Rua das Pizzas, 123 - Centro - Sua Cidade</p>
+    <p>📞 Telefone: (00) 1234-5678</p>
+    <p>📱 WhatsApp: (00) 98765-4321</p>
+    <p>🕒 Horário: Seg a Dom - 18h às 23h</p>
+  </section>
+
+  <footer>
+    © 2025 Pizzaria Bella Massa - Todos os direitos reservados.
+  </footer>
+</body>
+</html>
